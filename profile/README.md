@@ -13,10 +13,13 @@ Every product follows one rule: **show the evidence, and let people decide.**
 
 ### What we build
 
+Each product has its own name and is built, hosted and supported by Cairn.
+
 | | |
 |---|---|
-| **[ElectraGuard AI](https://github.com/karakaraye/Electraguard-Ai)** | Election observation and citizen accountability for Nigeria. Observers and citizens report what they see at polling units, even offline. Trained reviewers check every report, and the public sees only reviewed totals. Our entry to the #AI4Elections hackathon, Track 5. |
-| **Trace** | Complaint and incident intelligence for banks and payment companies. It connects complaints and failed transactions to find shared problems early, explain their causes and prove the fix worked. In development. |
+| **[ElectraGuard AI](https://github.com/karakaraye/Electraguard-Ai)** | Election observation and citizen accountability for Nigeria. Observers and citizens report what they see at polling units, even offline, by app, SMS or USSD. Trained reviewers check every report, and the public sees only reviewed totals, with small numbers hidden. Our entry to the #AI4Elections hackathon, Track 5. |
+| **Trace by Cairn** | Complaint and incident intelligence for banks and payment companies. It connects complaints and failed transactions to find shared problems early, explain their causes and prove the fix worked. In development. |
+| **Thole by Cairn** | Appointment access for clinics and services. Customers reply in one tap, staff see who has not answered, and released time goes to the waiting list, one claim per place. In development. |
 
 ### How we work
 
@@ -26,4 +29,4 @@ Every product follows one rule: **show the evidence, and let people decide.**
 
 ### Contact
 
-Cairn is based in Nigeria. Write to us at [teamcairn@gmail.com](mailto:teamcairn@gmail.com).
+Cairn is the trading name of Cairn Africa Limited, being incorporated in Nigeria. Write to us at [teamcairn@gmail.com](mailto:teamcairn@gmail.com).
